@@ -12,5 +12,9 @@ class SimpleTests(SimpleTestCase):
         response = self.client.get('/sell/')
         self.assertEqual(response.status_code, 200)
 
+    def test_info_page(self):
+        response = self.client.get('/info_page/')
+        self.assertEqual(response.status_code, 200)
+
 
 # Create your tests here.

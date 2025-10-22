@@ -11,3 +11,6 @@ class MainPage(TemplateView):
 class AboutPage(TemplateView):
     template_name = 'pages/sell.html'
 
+class InfoPage(TemplateView):
+    template_name = 'pages/info_page.html'
+

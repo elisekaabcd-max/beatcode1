@@ -1,8 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
-<header>
-    <a href="{% url 'buy' %}">buy</a> | <a href="{% url 'sell' %}">sell</a>
-</header>
+<head>
+    <title>{% block title %}BEATCODE{% endblock %}</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-{% block content %}
-{% endblock %}
+<body>
+    <header>
+        <nav class="navbar">
+             <a href="{% url 'buy' %}">buy</a> | <a href="{% url 'sell' %}">sell</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        <!-- СЮДА БУДЕТ ПОДСТАВЛЯТЬСЯ КОНТЕНТ ИЗ ДРУГИХ ФАЙЛОВ -->
+        {% endblock %}
+    </main>
+<footer>
+    <a href="{% url 'info_page' %}">© 2025 BeatCode</a>
+    <p> Все права защищены</p>
+</footer>
+</body>
+</html>
+
+
