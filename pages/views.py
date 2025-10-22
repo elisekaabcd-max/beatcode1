@@ -9,5 +9,5 @@ class MainPage(TemplateView):
     template_name = 'pages/buy.html'
 
 class AboutPage(TemplateView):
-    template_name = 'pages/sale.html'
+    template_name = 'pages/sell.html'
 
