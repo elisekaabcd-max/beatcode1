@@ -1,8 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    {% load static %}
     <title>{% block title %}BEATCODE{% endblock %}</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="{% static 'logo.ico' %}">
+    <link rel="icon" type="image/jpg" href="{% static 'logo.jpg' %}">
 </head>
 
 <body>
